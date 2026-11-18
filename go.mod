@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/0magnet/bottle v0.0.1-0.20261028202309-2b922f28f74e
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/net v0.62.0
+	golang.org/x/net v0.63.0
 )
 
 require go.yaml.in/yaml/v3 v3.0.5 // indirect
