@@ -3,7 +3,7 @@ module github.com/0magnet/got
 go 1.26.0
 
 require (
-	github.com/0magnet/bottle v0.0.1-0.20261128194400-933074d2002b
+	github.com/0magnet/bottle v0.0.1-0.20261204021256-be1e37790308
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/net v0.63.0
 )
