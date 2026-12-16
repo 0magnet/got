@@ -1,4 +1,4 @@
-# github.com/0magnet/bottle v0.0.1-0.20261210171325-9462206cff50
+# github.com/0magnet/bottle v0.0.1-0.20261215212404-2f365bc61770
 ## explicit; go 1.24
 github.com/0magnet/bottle/vnet
 # github.com/stretchr/testify v1.12.1
